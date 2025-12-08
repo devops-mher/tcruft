@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Under Construction</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        font-family: Arial, sans-serif;
+
+        background-image: url('https://img1.wsimg.com/isteam/getty/171292804/:/rs=w:2558,m');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+
+        position: relative;
+    }
+
+    body::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.55);
+        z-index: 1;
+    }
+
+    .top-title {
+        position: absolute;
+        top: 20px;
+        font-size: 32px;
+        font-weight: bold;
+        color: #fff;
+        letter-spacing: 4px;
+        z-index: 2;
+    }
+
+    .content {
+        position: relative;
+        z-index: 2;
+        color: #fff;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 52px;
+        margin: 0;
+        letter-spacing: 2px;
+    }
+
+    .subtitle {
+        font-size: 26px;
+        margin-top: 15px;
+        opacity: 0.9;
+    }
+
+    /* 🟦 Мобильная адаптация */
+    @media (max-width: 600px) {
+        .top-title {
+            font-size: 26px;
+            top: 15px;
+            letter-spacing: 3px;
+        }
+        h1 {
+            font-size: 38px;
+        }
+        .subtitle {
+            font-size: 20px;
+        }
+        body {
+            padding: 10px;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<div class="top-title">TCRUFT</div>
+
+<div class="content">
+    <p class="subtitle">Learn. Play. Grow.</p>
+</div>
+
+</body>
+</html>
